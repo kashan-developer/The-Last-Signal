@@ -86,7 +86,7 @@ export const chapter5: ChapterModule = {
     storm(w, 1.2, 6, 14);
 
     const terrain = new Terrain({ size: 380, resolution: 170, seed: 21, amplitude: 8, frequency: 0.016, center: [0, 60], baseHeight: base, rim: { start: 0.55, height: 50 },
-      flatten: [{ pts: PATH, width: 4, falloff: 5 }, { pts: [[TOWER_AT.x - 8, TOWER_AT.z], [TOWER_AT.x + 8, TOWER_AT.z]], width: 22, falloff: 6 }, { pts: [[SHED.x - 3, SHED.z], [SHED.x + 3, SHED.z]], width: 8, falloff: 4 }] });
+      flatten: [{ pts: PATH, width: 4, falloff: 5, height: (x, z) => base(x, z) }, { pts: [[TOWER_AT.x - 8, TOWER_AT.z], [TOWER_AT.x + 8, TOWER_AT.z]], width: 22, falloff: 6, height: base(0, 120) }, { pts: [[SHED.x - 3, SHED.z], [SHED.x + 3, SHED.z]], width: 8, falloff: 4, height: base(SHED.x, SHED.z) }] });
     w.terrain = terrain;
     const H = (x: number, z: number) => terrain.height(x, z);
     const G = (x: number, z: number, dy = 0) => V(x, H(x, z) + dy, z);

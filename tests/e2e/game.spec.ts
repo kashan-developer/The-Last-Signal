@@ -55,7 +55,7 @@ test('rewarded ad (simulator) grants only after completion', async ({ page }) =>
   await bootToMenu(page);
   await page.evaluate(async () => { const g = (window as any).__TLS__; await g.ads.init(); });
   await page.waitForFunction(() => (window as any).__TLS__.ads.canOfferReward(), null, { timeout: 30_000 });
-  const p = page.evaluate(() => (window as any).__TLS__.ads.showRewarded('hint'));
+  const p = page.evaluate(() => (window as any).__TLS__.ads.showRewarded('puzzleHint'));
   await expect(page.getByTestId('sim-ad')).toBeVisible();
   await page.waitForTimeout(3000);
   await page.getByTestId('sim-ad-close').click();

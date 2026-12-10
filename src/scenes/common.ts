@@ -170,5 +170,5 @@ export function room(w: World, name: string, x: number, z: number, wd: number, d
 export function facilityLight(w: World, name: string, pos: Vector3, powered: () => boolean, range = 11) {
   w.place('fluorescent', pos.add(V(0, -0.02, 0)), { collider: false, scale: 1 });
   w.pointLight(`${name}_on`, pos.add(V(0, -0.4, 0)), new Color3(0.82, 0.92, 1), 3.2, range, { when: powered, flicker: 0.08 });
-  w.pointLight(`${name}_em`, pos.add(V(0, -0.4, 0)), new Color3(1, 0.12, 0.06), 1.6, range * 0.8, { when: () => !powered() });
+  w.pointLight(`${name}_em`, pos.add(V(0, -0.4, 0)), new Color3(1, 0.2, 0.12), 2.6, range * 0.9, { when: () => !powered() });
 }

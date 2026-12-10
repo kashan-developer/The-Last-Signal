@@ -31,7 +31,7 @@ export const chapter3: ChapterModule = {
 
   async build(w) {
     const s = w.scene; const st = w.state; const pw = () => powered(w);
-    w.atmo.setup({ hdri: 'nightAlt', envIntensity: 0.12, fogDensity: 0.035, fogColor: new Color3(0.02, 0.022, 0.025), moonIntensity: 0, ambient: 0.05, skybox: false });
+    w.atmo.setup({ hdri: 'nightAlt', envIntensity: 0.3, fogDensity: 0.03, fogColor: new Color3(0.02, 0.022, 0.025), moonIntensity: 0, ambient: 0.1, skybox: false });
     s.clearColor.set(0, 0, 0, 1);
 
     // ---------- entry stairs (from the hatch) ----------

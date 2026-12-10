@@ -74,7 +74,8 @@ export class Materials {
   screen(name: string, draw: (ctx: CanvasRenderingContext2D, w: number, h: number) => void, w = 512, h = 320, glow = 1): { mat: StandardMaterial; tex: DynamicTexture; redraw: (fn?: typeof draw) => void } {
     const tex = new DynamicTexture(`${name}_tex`, { width: w, height: h }, this.scene, true);
     const mat = new StandardMaterial(name, this.scene);
-    mat.disableLighting = true; mat.emissiveTexture = tex; mat.diffuseColor = Color3.Black(); mat.emissiveColor = new Color3(glow, glow, glow);
+    // StandardMaterial ADDS emissiveColor to the emissive texture, so brightness goes through tex.level.
+    tex.level = glow; mat.disableLighting = true; mat.emissiveTexture = tex; mat.diffuseColor = Color3.Black(); mat.emissiveColor = Color3.Black(); mat.specularColor = Color3.Black();
     const redraw = (fn = draw) => { const ctx = tex.getContext() as unknown as CanvasRenderingContext2D; fn(ctx, w, h); tex.update(); };
     redraw();
     return { mat, tex, redraw };

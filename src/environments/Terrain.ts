@@ -67,7 +67,7 @@ export class Terrain {
     }
     for (let j = 0; j < res; j++) for (let i = 0; i < res; i++) {
       const a = j * (res + 1) + i, b = a + 1, c = a + res + 1, d = c + 1;
-      indices.push(a, c, b, b, c, d);
+      indices.push(a, b, c, b, d, c);
     }
     VertexData.ComputeNormals(positions, indices, normals);
     const vd = new VertexData(); vd.positions = positions; vd.indices = indices; vd.normals = normals; vd.uvs = uvs;
@@ -106,7 +106,7 @@ export class Terrain {
     const row = across + 1;
     for (let i = 0; i < samples.length - 1; i++) for (let a = 0; a < across; a++) {
       const p0 = i * row + a, p1 = p0 + 1, p2 = p0 + row, p3 = p2 + 1;
-      indices.push(p0, p2, p1, p1, p2, p3);
+      indices.push(p0, p1, p2, p1, p3, p2);
     }
     VertexData.ComputeNormals(positions, indices, normals);
     const vd = new VertexData(); vd.positions = positions; vd.indices = indices; vd.normals = normals; vd.uvs = uvs;

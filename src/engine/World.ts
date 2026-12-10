@@ -1,5 +1,5 @@
 import {
-  Color3, Mesh, MeshBuilder, PointLight, SpotLight, TransformNode, Vector3, type Scene, type AbstractMesh, ShadowGenerator, CascadedShadowGenerator,
+  Color3, Light, Mesh, MeshBuilder, PointLight, SpotLight, TransformNode, Vector3, type Scene, type AbstractMesh, ShadowGenerator, CascadedShadowGenerator,
 } from '@babylonjs/core';
 import { Materials } from '../rendering/Materials';
 import { AssetLibrary, type PlaceOptions } from '../environments/AssetLibrary';
@@ -117,6 +117,8 @@ export class World {
 
   pointLight(name: string, pos: Vector3, color: Color3, intensity: number, range: number, opts: { flicker?: number; when?: () => boolean } = {}): PointLight {
     const l = new PointLight(name, pos, this.scene);
+    // range-based (artist) falloff: intensities behave predictably with PBR instead of inverse-square
+    l.falloffType = Light.FALLOFF_STANDARD;
     l.diffuse = color; l.specular = color.scale(0.5); l.intensity = intensity; l.range = range;
     const base = intensity;
     l.metadata = { want: true };

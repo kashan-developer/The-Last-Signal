@@ -23,7 +23,7 @@ describe('AdManager', () => {
     await am.init(); await flush();
     expect(am.canOfferReward()).toBe(true);
     const rewarded = vi.fn(); am.on('rewarded', rewarded);
-    expect(await am.showRewarded('battery')).toBe(true);
+    expect(await am.showRewarded('extraBattery')).toBe(true);
     expect(rewarded).toHaveBeenCalledTimes(1);
     await flush();
     expect(am.canOfferReward()).toBe(false); // cooldown
@@ -34,7 +34,7 @@ describe('AdManager', () => {
     const am = new AdManager(mockProvider({ showRewarded: async () => false }));
     await am.init(); await flush();
     const rewarded = vi.fn(); am.on('rewarded', rewarded);
-    expect(await am.showRewarded('hint')).toBe(false);
+    expect(await am.showRewarded('puzzleHint')).toBe(false);
     expect(rewarded).not.toHaveBeenCalled();
   });
   it('requests no ads without consent', async () => {
@@ -59,7 +59,7 @@ describe('AdManager', () => {
     const am = new AdManager(null);
     await am.init();
     expect(am.canOfferReward()).toBe(false);
-    expect(await am.showRewarded('battery')).toBe(false);
+    expect(await am.showRewarded('extraBattery')).toBe(false);
     expect(await am.maybeShowInterstitialAfterChapter()).toBe(false);
   });
 });

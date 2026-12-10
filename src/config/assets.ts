@@ -29,6 +29,11 @@ export const MODELS = {
 } as const;
 export type ModelKey = keyof typeof MODELS;
 
+/** Per-model base scale for sources authored at a different unit scale (measured in-engine). */
+export const MODEL_BASE_SCALE: Partial<Record<ModelKey, number>> = {
+  steelShelves: 0.1, // source is ~11 x 21 m; scaled to a 1.1 x 2.1 m shelving unit
+};
+
 const T = (cat: string, id: string) => ({ diff: `assets/textures/${cat}/${id}_diff.jpg`, nor: `assets/textures/${cat}/${id}_nor_gl.jpg`, arm: `assets/textures/${cat}/${id}_arm.jpg` });
 export const TEXTURES = {
   forestGround: T('terrain', 'forrest_ground_01'), mudLeaves: T('terrain', 'brown_mud_leaves_01'), asphalt: T('terrain', 'asphalt_02'),

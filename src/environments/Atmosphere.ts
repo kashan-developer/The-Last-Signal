@@ -64,7 +64,7 @@ export class Atmosphere {
     const sky = MeshBuilder.CreateSphere('sky', { diameter: 900, segments: 16, sideOrientation: Mesh.BACKSIDE }, this.scene);
     const mat = new StandardMaterial('skyMat', this.scene);
     mat.emissiveTexture = dt; mat.diffuseColor = Color3.Black(); mat.specularColor = Color3.Black(); mat.disableLighting = true; mat.fogEnabled = false;
-    (mat.emissiveTexture as Texture).uScale = 1; mat.emissiveColor = new Color3(1, 1, 1);
+    (mat.emissiveTexture as Texture).uScale = 1; mat.emissiveColor = Color3.Black(); // emissiveColor is ADDED to the texture
     sky.material = mat; sky.infiniteDistance = true; sky.isPickable = false; sky.applyFog = false;
     this.sky = sky; this.skyMat = mat; this.baseSky = mat.emissiveColor.clone();
     this.scene.onBeforeRenderObservable.add(() => { (dt as Texture).uOffset += this.engine.getDeltaTime() * 0.0000025; });
@@ -121,7 +121,7 @@ export class Atmosphere {
     const next = () => {
       if (i >= steps.length || !this.moon) return;
       this.moon.intensity = steps[i];
-      if (this.skyMat) this.skyMat.emissiveColor = this.baseSky.scale(1 + (steps[i] - this.baseMoon) * 1.5);
+      if (this.skyMat) this.skyMat.emissiveColor = this.baseSky.add(new Color3(0.5, 0.55, 0.65).scale(Math.max(0, steps[i] - this.baseMoon) * 0.35));
       setTimeout(next, durs[i++]);
     };
     next();

@@ -98,7 +98,7 @@ export class Vegetation {
     m.useAlphaFromAlbedoTexture = true;
     m.transparencyMode = PBRMaterial.PBRMATERIAL_ALPHATEST; m.alphaCutOff = 0.45;
     m.backFaceCulling = false; m.twoSidedLighting = true;
-    m.metallic = 0; m.roughness = 0.85; m.albedoColor = new Color3(0.75, 0.85, 0.75);
+    m.metallic = 0; m.roughness = 0.95; m.albedoColor = new Color3(0.42, 0.55, 0.42); m.environmentIntensity = 0.35; m.specularIntensity = 0.2;
     m.subSurface.isTranslucencyEnabled = true; m.subSurface.translucencyIntensity = 0.4;
     m.maxSimultaneousLights = 6;
     this.foliageMat = m;

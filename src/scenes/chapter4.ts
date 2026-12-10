@@ -27,7 +27,7 @@ export const chapter4: ChapterModule = {
 
   async build(w) {
     const s = w.scene; const st = w.state; const on = () => true;
-    w.atmo.setup({ hdri: 'nightAlt', envIntensity: 0.18, fogDensity: 0.022, fogColor: new Color3(0.03, 0.035, 0.04), moonIntensity: 0, ambient: 0.07, skybox: false });
+    w.atmo.setup({ hdri: 'nightAlt', envIntensity: 0.4, fogDensity: 0.02, fogColor: new Color3(0.03, 0.035, 0.04), moonIntensity: 0, ambient: 0.14, skybox: false });
     s.clearColor.set(0, 0, 0, 1);
 
     // ---------- main hall ----------
@@ -143,7 +143,8 @@ export const chapter4: ChapterModule = {
     const wall = MeshBuilder.CreatePlane('c4_wallscreen', { width: 6, height: 1.9 }, s); wall.position = V(-1, 2.5, 75.85); wall.material = big.mat;
     w.buildings.block('phase_pedestal', [0.6, 1, 0.6], V(0, 0.5, 69), 'metalPlate', { surface: 'metal' });
     w.pickup({ id: 'c4_phasekey', item: 'phaseKey', model: 'circuitBoard', pos: V(0, 1.02, 69), scale: 1.2, prompt: 'Take the Phase Key', onPick: () => void w.game.dialogue.play('c4_phase_key') });
-    w.lamp('control_l', V(0, 3.9, 70), new Color3(0.8, 0.9, 1), 3.5, 13);
+    w.lamp('control_l', V(0, 3.9, 68), new Color3(0.8, 0.9, 1), 4.5, 13);
+    w.lamp('control_l2', V(0, 3.9, 73.5), new Color3(0.8, 0.9, 1), 3.5, 11);
     w.beacon('control_beacon', V(-6.5, 3.6, 75.5));
     // service lift
     corridor(w, 'lift', 'z', 4, 76, 80, { width: 2.2, height: 2.6 });

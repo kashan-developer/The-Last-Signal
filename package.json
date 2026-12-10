@@ -33,6 +33,7 @@
   "devDependencies": {
     "@capacitor/cli": "^9.1.1",
     "@playwright/test": "^1.63.0",
+    "@types/node": "^24.19.5",
     "jsdom": "^31.1.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",

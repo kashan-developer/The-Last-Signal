@@ -2,7 +2,7 @@ import {
   AbstractMesh, AssetContainer, LoadAssetContainerAsync, Matrix, Mesh, MeshBuilder, Quaternion, TransformNode, Vector3, type Scene, PBRMaterial,
 } from '@babylonjs/core';
 import '@babylonjs/loaders/glTF';
-import { MODELS, type ModelKey } from '../config/assets';
+import { MODELS, MODEL_BASE_SCALE, type ModelKey } from '../config/assets';
 
 export interface PlaceOptions {
   rotY?: number; scale?: number; collider?: boolean | 'box' | 'none'; name?: string; pickable?: boolean;
@@ -54,7 +54,7 @@ export class AssetLibrary {
       const bb = m.getBoundingInfo().boundingBox;
       min = Vector3.Minimize(min, bb.minimumWorld); max = Vector3.Maximize(max, bb.maximumWorld);
     }
-    return max.subtract(min);
+    return max.subtract(min).scale(MODEL_BASE_SCALE[key] ?? 1);
   }
 
   place(key: ModelKey, pos: Vector3, o: PlaceOptions = {}): TransformNode {
@@ -63,7 +63,7 @@ export class AssetLibrary {
     const root = new TransformNode(name, this.scene);
     root.position.copyFrom(pos);
     if (o.rot) root.rotation.copyFrom(o.rot); else root.rotation.y = o.rotY ?? 0;
-    root.scaling.setAll(o.scale ?? 1);
+    root.scaling.setAll((o.scale ?? 1) * (MODEL_BASE_SCALE[key] ?? 1));
     if (!c) { // fallback marker so missing assets are obvious but not game-breaking
       const box = MeshBuilder.CreateBox(`${name}_missing`, { size: 0.5 }, this.scene);
       box.parent = root; box.position.y = 0.25;
