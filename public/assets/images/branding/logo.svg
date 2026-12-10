@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="The Last Signal">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f4ead6"/><stop offset="1" stop-color="#b9a988"/></linearGradient>
+    <radialGradient id="r" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff5a3a"/><stop offset="1" stop-color="#ff5a3a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g fill="none" stroke="#d9cdb3" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <path d="M320 30 L300 120 M320 30 L340 120 M306 92 L334 92 M311 68 L329 68"/>
+    <path d="M296 22 a34 34 0 0 1 48 0" opacity="0.7"/><path d="M285 12 a50 50 0 0 1 70 0" opacity="0.45"/><path d="M274 2 a66 66 0 0 1 92 0" opacity="0.25"/>
+  </g>
+  <circle cx="320" cy="28" r="14" fill="url(#r)"/><circle cx="320" cy="28" r="3.5" fill="#ff6a48"/>
+  <text x="320" y="166" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="10" fill="url(#g)">THE LAST SIGNAL</text>
+  <path d="M120 186 H260 l8 -8 l8 14 l8 -22 l8 26 l8 -10 H520" fill="none" stroke="#ff5a3a" stroke-width="2.4" stroke-linejoin="round" opacity="0.85"/>
+</svg>

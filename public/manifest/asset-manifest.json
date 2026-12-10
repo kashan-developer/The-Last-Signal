@@ -1,0 +1,995 @@
+{
+  "generated": "2026-12-10T16:49:29.201Z",
+  "source": "Poly Haven",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://polyhaven.com/license",
+  "models": [
+    {
+      "id": "dead_tree_trunk",
+      "name": "Dead Tree Trunk",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/dead_tree_trunk/dead_tree_trunk.gltf",
+      "sourceUrl": "https://polyhaven.com/a/dead_tree_trunk",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dead_tree_trunk/dead_tree_trunk_1k.gltf",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 4787539
+    },
+    {
+      "id": "tree_stump_01",
+      "name": "Tree Stump 01",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/tree_stump_01/tree_stump_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/tree_stump_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_stump_01/tree_stump_01_1k.gltf",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3939674
+    },
+    {
+      "id": "fern_02",
+      "name": "Fern 02",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/fern_02/fern_02.gltf",
+      "sourceUrl": "https://polyhaven.com/a/fern_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fern_02/fern_02_1k.gltf",
+      "authors": "Rob Tuytel (scanning), Rico Cilliers (modeling)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1146361
+    },
+    {
+      "id": "grass_medium_01",
+      "name": "Grass Medium 01",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/grass_medium_01/grass_medium_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/grass_medium_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf",
+      "authors": "Rob Tuytel (Photography), Rico Cilliers (Modeling)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3065099
+    },
+    {
+      "id": "dry_branches_medium_01",
+      "name": "Dry Branches Medium 01",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/dry_branches_medium_01/dry_branches_medium_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/dry_branches_medium_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dry_branches_medium_01/dry_branches_medium_01_1k.gltf",
+      "authors": "Rico Cilliers (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3251642
+    },
+    {
+      "id": "rock_moss_set_01",
+      "name": "Rock Moss Set 01",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/rock_moss_set_01/rock_moss_set_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/rock_moss_set_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+      "authors": "Kless Gyzen (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1937065
+    },
+    {
+      "id": "boulder_01",
+      "name": "Boulder 01",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/boulder_01/boulder_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/boulder_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boulder_01/boulder_01_1k.gltf",
+      "authors": "Rico Cilliers (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 5771986
+    },
+    {
+      "id": "shrub_02",
+      "name": "Shrub 02",
+      "category": "vegetation",
+      "localPath": "assets/models/vegetation/shrub_02/shrub_02.gltf",
+      "sourceUrl": "https://polyhaven.com/a/shrub_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_02/shrub_02_1k.gltf",
+      "authors": "Rico Cilliers (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1966425
+    },
+    {
+      "id": "covered_car",
+      "name": "Covered Car",
+      "category": "vehicles",
+      "localPath": "assets/models/vehicles/covered_car/covered_car.gltf",
+      "sourceUrl": "https://polyhaven.com/a/covered_car",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/covered_car/covered_car_1k.gltf",
+      "authors": "MP (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2349276
+    },
+    {
+      "id": "old_tyre",
+      "name": "Old Tyre",
+      "category": "vehicles",
+      "localPath": "assets/models/vehicles/old_tyre/old_tyre.gltf",
+      "sourceUrl": "https://polyhaven.com/a/old_tyre",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_tyre/old_tyre_1k.gltf",
+      "authors": "MP (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2237203
+    },
+    {
+      "id": "street_lamp_01",
+      "name": "Street Lamp 01",
+      "category": "buildings",
+      "localPath": "assets/models/buildings/street_lamp_01/street_lamp_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/street_lamp_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_01/street_lamp_01_1k.gltf",
+      "authors": "Josh Dean (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2166163
+    },
+    {
+      "id": "concrete_road_barrier",
+      "name": "Concrete Road Barrier",
+      "category": "buildings",
+      "localPath": "assets/models/buildings/concrete_road_barrier/concrete_road_barrier.gltf",
+      "sourceUrl": "https://polyhaven.com/a/concrete_road_barrier",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_road_barrier/concrete_road_barrier_1k.gltf",
+      "authors": "Amal Kumar (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3750787
+    },
+    {
+      "id": "utility_box_01",
+      "name": "Utility Box 01",
+      "category": "buildings",
+      "localPath": "assets/models/buildings/utility_box_01/utility_box_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/utility_box_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/utility_box_01/utility_box_01_1k.gltf",
+      "authors": "James Ray Cock (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1977061
+    },
+    {
+      "id": "rollershutter_door",
+      "name": "Rollershutter Door",
+      "category": "buildings",
+      "localPath": "assets/models/buildings/rollershutter_door/rollershutter_door.gltf",
+      "sourceUrl": "https://polyhaven.com/a/rollershutter_door",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rollershutter_door/rollershutter_door_1k.gltf",
+      "authors": "MP (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2342983
+    },
+    {
+      "id": "WoodenTable_01",
+      "name": "Wooden Table 01",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/WoodenTable_01/WoodenTable_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/WoodenTable_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenTable_01/WoodenTable_01_1k.gltf",
+      "authors": "Ethan Place (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 554348
+    },
+    {
+      "id": "WoodenChair_01",
+      "name": "Wooden Chair 01",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/WoodenChair_01/WoodenChair_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/WoodenChair_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenChair_01/WoodenChair_01_1k.gltf",
+      "authors": "Jake Mobley (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1079531
+    },
+    {
+      "id": "wooden_bookshelf_worn",
+      "name": "Wooden Bookshelf Worn",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/wooden_bookshelf_worn/wooden_bookshelf_worn.gltf",
+      "sourceUrl": "https://polyhaven.com/a/wooden_bookshelf_worn",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2777194
+    },
+    {
+      "id": "old_bed_frame",
+      "name": "Old Bed Frame",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/old_bed_frame/old_bed_frame.gltf",
+      "sourceUrl": "https://polyhaven.com/a/old_bed_frame",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_bed_frame/old_bed_frame_1k.gltf",
+      "authors": "Luca B (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 4041628
+    },
+    {
+      "id": "drawer_cabinet",
+      "name": "Drawer Cabinet",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/drawer_cabinet/drawer_cabinet.gltf",
+      "sourceUrl": "https://polyhaven.com/a/drawer_cabinet",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/drawer_cabinet/drawer_cabinet_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1143429
+    },
+    {
+      "id": "metal_office_desk",
+      "name": "Metal Office Desk",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/metal_office_desk/metal_office_desk.gltf",
+      "sourceUrl": "https://polyhaven.com/a/metal_office_desk",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_office_desk/metal_office_desk_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1606530
+    },
+    {
+      "id": "steel_frame_shelves_01",
+      "name": "Steel Frame Shelves 01",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/steel_frame_shelves_01/steel_frame_shelves_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/steel_frame_shelves_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/steel_frame_shelves_01/steel_frame_shelves_01_1k.gltf",
+      "authors": "James Ray Cock (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1597356
+    },
+    {
+      "id": "worn_metal_rack",
+      "name": "Worn Metal Rack",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/worn_metal_rack/worn_metal_rack.gltf",
+      "sourceUrl": "https://polyhaven.com/a/worn_metal_rack",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/worn_metal_rack/worn_metal_rack_1k.gltf",
+      "authors": "Luca B (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2009106
+    },
+    {
+      "id": "Shelf_01",
+      "name": "Shelf 01",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/Shelf_01/Shelf_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/Shelf_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Shelf_01/Shelf_01_1k.gltf",
+      "authors": "Gabriel Radić (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 605448
+    },
+    {
+      "id": "Rockingchair_01",
+      "name": "Rockingchair 01",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/Rockingchair_01/Rockingchair_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/Rockingchair_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Rockingchair_01/Rockingchair_01_1k.gltf",
+      "authors": "Jorge Camacho (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 804765
+    },
+    {
+      "id": "metal_stool_01",
+      "name": "Metal Stool 01",
+      "category": "furniture",
+      "localPath": "assets/models/furniture/metal_stool_01/metal_stool_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/metal_stool_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_stool_01/metal_stool_01_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2286960
+    },
+    {
+      "id": "vintage_radio_transceiver",
+      "name": "Vintage Radio Transceiver",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/vintage_radio_transceiver/vintage_radio_transceiver.gltf",
+      "sourceUrl": "https://polyhaven.com/a/vintage_radio_transceiver",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_radio_transceiver/vintage_radio_transceiver_1k.gltf",
+      "authors": "Mateusz Sadek (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 6301480
+    },
+    {
+      "id": "portable_generator",
+      "name": "Portable Generator",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/portable_generator/portable_generator.gltf",
+      "sourceUrl": "https://polyhaven.com/a/portable_generator",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/portable_generator/portable_generator_1k.gltf",
+      "authors": "James Ray Cock (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3434440
+    },
+    {
+      "id": "classic_laptop",
+      "name": "Classic Laptop",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/classic_laptop/classic_laptop.gltf",
+      "sourceUrl": "https://polyhaven.com/a/classic_laptop",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/classic_laptop/classic_laptop_1k.gltf",
+      "authors": "Arrangemonk (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2184059
+    },
+    {
+      "id": "industrial_microscope",
+      "name": "Industrial Microscope",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/industrial_microscope/industrial_microscope.gltf",
+      "sourceUrl": "https://polyhaven.com/a/industrial_microscope",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_microscope/industrial_microscope_1k.gltf",
+      "authors": "Lukas Walzer (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2456539
+    },
+    {
+      "id": "chemistry_set",
+      "name": "Chemistry Set",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/chemistry_set/chemistry_set.gltf",
+      "sourceUrl": "https://polyhaven.com/a/chemistry_set",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chemistry_set/chemistry_set_1k.gltf",
+      "authors": "Jiří Ptáček (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3206159
+    },
+    {
+      "id": "television_02",
+      "name": "Television 02",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/television_02/television_02.gltf",
+      "sourceUrl": "https://polyhaven.com/a/television_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/television_02/television_02_1k.gltf",
+      "authors": "Benny Weimer (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1239955
+    },
+    {
+      "id": "power_box_01",
+      "name": "Power Box 01",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/power_box_01/power_box_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/power_box_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/power_box_01/power_box_01_1k.gltf",
+      "authors": "Rico Cilliers (Modeling & Texturing), Yann Kervran (Rigging)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2725643
+    },
+    {
+      "id": "security_camera_01",
+      "name": "Security Camera 01",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/security_camera_01/security_camera_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/security_camera_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/security_camera_01/security_camera_01_1k.gltf",
+      "authors": "Alexander Otterbeck (Modeling & Texturing), Yann Kervran (Rigging)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1759323
+    },
+    {
+      "id": "vintage_spacecraft_instrument",
+      "name": "Vintage Spacecraft Instrument",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/vintage_spacecraft_instrument/vintage_spacecraft_instrument.gltf",
+      "sourceUrl": "https://polyhaven.com/a/vintage_spacecraft_instrument",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_spacecraft_instrument/vintage_spacecraft_instrument_1k.gltf",
+      "authors": "Michał Wiśniewski (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3665564
+    },
+    {
+      "id": "retro_multimeter",
+      "name": "Retro Multimeter",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/retro_multimeter/retro_multimeter.gltf",
+      "sourceUrl": "https://polyhaven.com/a/retro_multimeter",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/retro_multimeter/retro_multimeter_1k.gltf",
+      "authors": "elli moeller (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1393330
+    },
+    {
+      "id": "CashRegister_01",
+      "name": "Cash Register 01",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/CashRegister_01/CashRegister_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/CashRegister_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/CashRegister_01/CashRegister_01_1k.gltf",
+      "authors": "Joe Seabuhr (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1039472
+    },
+    {
+      "id": "mounted_fluorescent_lights",
+      "name": "Mounted Fluorescent Lights",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/mounted_fluorescent_lights/mounted_fluorescent_lights.gltf",
+      "sourceUrl": "https://polyhaven.com/a/mounted_fluorescent_lights",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1864362
+    },
+    {
+      "id": "industrial_wall_lamp",
+      "name": "Industrial Wall Lamp",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/industrial_wall_lamp/industrial_wall_lamp.gltf",
+      "sourceUrl": "https://polyhaven.com/a/industrial_wall_lamp",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_wall_lamp/industrial_wall_lamp_1k.gltf",
+      "authors": "Kuutti Siitonen (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3778230
+    },
+    {
+      "id": "caged_hanging_light",
+      "name": "Caged Hanging Light",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/caged_hanging_light/caged_hanging_light.gltf",
+      "sourceUrl": "https://polyhaven.com/a/caged_hanging_light",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/caged_hanging_light/caged_hanging_light_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3066504
+    },
+    {
+      "id": "cassette_player",
+      "name": "Cassette Player",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/cassette_player/cassette_player.gltf",
+      "sourceUrl": "https://polyhaven.com/a/cassette_player",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cassette_player/cassette_player_1k.gltf",
+      "authors": "Oday Abuzaeed (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 944682
+    },
+    {
+      "id": "modular_industrial_pipes_01",
+      "name": "Modular Industrial Pipes 01",
+      "category": "equipment",
+      "localPath": "assets/models/equipment/modular_industrial_pipes_01/modular_industrial_pipes_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/modular_industrial_pipes_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf",
+      "authors": "Jorge Camacho (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 4823938
+    },
+    {
+      "id": "vintage_flashlight",
+      "name": "Vintage Flashlight",
+      "category": "items",
+      "localPath": "assets/models/items/vintage_flashlight/vintage_flashlight.gltf",
+      "sourceUrl": "https://polyhaven.com/a/vintage_flashlight",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_flashlight/vintage_flashlight_1k.gltf",
+      "authors": "Omar M. El-Safy (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1835236
+    },
+    {
+      "id": "Lantern_01",
+      "name": "Lantern 01",
+      "category": "items",
+      "localPath": "assets/models/items/Lantern_01/Lantern_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/Lantern_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Lantern_01/Lantern_01_1k.gltf",
+      "authors": "Rajil Jose Macatangay (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1420416
+    },
+    {
+      "id": "medical_box",
+      "name": "Medical Box",
+      "category": "items",
+      "localPath": "assets/models/items/medical_box/medical_box.gltf",
+      "sourceUrl": "https://polyhaven.com/a/medical_box",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/medical_box/medical_box_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1975384
+    },
+    {
+      "id": "metal_toolbox",
+      "name": "Metal Toolbox",
+      "category": "items",
+      "localPath": "assets/models/items/metal_toolbox/metal_toolbox.gltf",
+      "sourceUrl": "https://polyhaven.com/a/metal_toolbox",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_toolbox/metal_toolbox_1k.gltf",
+      "authors": "Mateusz Sadek (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2746835
+    },
+    {
+      "id": "clipboard",
+      "name": "Clipboard",
+      "category": "items",
+      "localPath": "assets/models/items/clipboard/clipboard.gltf",
+      "sourceUrl": "https://polyhaven.com/a/clipboard",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/clipboard/clipboard_1k.gltf",
+      "authors": "ProgrammerOnCoffee (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1786921
+    },
+    {
+      "id": "binder_notebook",
+      "name": "Binder Notebook",
+      "category": "items",
+      "localPath": "assets/models/items/binder_notebook/binder_notebook.gltf",
+      "sourceUrl": "https://polyhaven.com/a/binder_notebook",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/binder_notebook/binder_notebook_1k.gltf",
+      "authors": "DaDrood (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1889775
+    },
+    {
+      "id": "office_notepads",
+      "name": "Office Notepads",
+      "category": "items",
+      "localPath": "assets/models/items/office_notepads/office_notepads.gltf",
+      "sourceUrl": "https://polyhaven.com/a/office_notepads",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/office_notepads/office_notepads_1k.gltf",
+      "authors": "Ulan Cabanilla (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 1332895
+    },
+    {
+      "id": "old_gas_mask",
+      "name": "Old Gas Mask",
+      "category": "items",
+      "localPath": "assets/models/items/old_gas_mask/old_gas_mask.gltf",
+      "sourceUrl": "https://polyhaven.com/a/old_gas_mask",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_gas_mask/old_gas_mask_1k.gltf",
+      "authors": "Michał Wiśniewski (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2262447
+    },
+    {
+      "id": "Barrel_01",
+      "name": "Barrel_01",
+      "category": "items",
+      "localPath": "assets/models/items/Barrel_01/Barrel_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/Barrel_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Barrel_01/Barrel_01_1k.gltf",
+      "authors": "Jorge Camacho (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 692947
+    },
+    {
+      "id": "wooden_crate_01",
+      "name": "Wooden Crate 01",
+      "category": "items",
+      "localPath": "assets/models/items/wooden_crate_01/wooden_crate_01.gltf",
+      "sourceUrl": "https://polyhaven.com/a/wooden_crate_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "authors": "James Ray Cock (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2277087
+    },
+    {
+      "id": "old_military_crate",
+      "name": "Old Military Crate",
+      "category": "items",
+      "localPath": "assets/models/items/old_military_crate/old_military_crate.gltf",
+      "sourceUrl": "https://polyhaven.com/a/old_military_crate",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_military_crate/old_military_crate_1k.gltf",
+      "authors": "Jack Mava (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 2495423
+    },
+    {
+      "id": "metal_jerrycan",
+      "name": "Metal Jerrycan",
+      "category": "items",
+      "localPath": "assets/models/items/metal_jerrycan/metal_jerrycan.gltf",
+      "sourceUrl": "https://polyhaven.com/a/metal_jerrycan",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_jerrycan/metal_jerrycan_1k.gltf",
+      "authors": "Sean Buckley (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3034558
+    },
+    {
+      "id": "circuit_board",
+      "name": "Circuit Board",
+      "category": "items",
+      "localPath": "assets/models/items/circuit_board/circuit_board.gltf",
+      "sourceUrl": "https://polyhaven.com/a/circuit_board",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/circuit_board/circuit_board_1k.gltf",
+      "authors": "Benny Weimer (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "bytes": 3288693
+    }
+  ],
+  "textures": [
+    {
+      "id": "forrest_ground_01",
+      "name": "Forest Ground 01",
+      "category": "terrain",
+      "sourceUrl": "https://polyhaven.com/a/forrest_ground_01",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/terrain/forrest_ground_01_diff.jpg",
+        "nor_gl": "assets/textures/terrain/forrest_ground_01_nor_gl.jpg",
+        "arm": "assets/textures/terrain/forrest_ground_01_arm.jpg"
+      }
+    },
+    {
+      "id": "brown_mud_leaves_01",
+      "name": "Brown Mud Leaves 01",
+      "category": "terrain",
+      "sourceUrl": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/terrain/brown_mud_leaves_01_diff.jpg",
+        "nor_gl": "assets/textures/terrain/brown_mud_leaves_01_nor_gl.jpg",
+        "arm": "assets/textures/terrain/brown_mud_leaves_01_arm.jpg"
+      }
+    },
+    {
+      "id": "asphalt_02",
+      "name": "Asphalt 02",
+      "category": "terrain",
+      "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/terrain/asphalt_02_diff.jpg",
+        "nor_gl": "assets/textures/terrain/asphalt_02_nor_gl.jpg",
+        "arm": "assets/textures/terrain/asphalt_02_arm.jpg"
+      }
+    },
+    {
+      "id": "rocky_trail",
+      "name": "Rocky Trail",
+      "category": "terrain",
+      "sourceUrl": "https://polyhaven.com/a/rocky_trail",
+      "authors": "Amal Kumar (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/terrain/rocky_trail_diff.jpg",
+        "nor_gl": "assets/textures/terrain/rocky_trail_nor_gl.jpg",
+        "arm": "assets/textures/terrain/rocky_trail_arm.jpg"
+      }
+    },
+    {
+      "id": "aerial_rocks_02",
+      "name": "Aerial Rocks 02",
+      "category": "terrain",
+      "sourceUrl": "https://polyhaven.com/a/aerial_rocks_02",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/terrain/aerial_rocks_02_diff.jpg",
+        "nor_gl": "assets/textures/terrain/aerial_rocks_02_nor_gl.jpg",
+        "arm": "assets/textures/terrain/aerial_rocks_02_arm.jpg"
+      }
+    },
+    {
+      "id": "grass_path_2",
+      "name": "Grass Path 2",
+      "category": "terrain",
+      "sourceUrl": "https://polyhaven.com/a/grass_path_2",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/terrain/grass_path_2_diff.jpg",
+        "nor_gl": "assets/textures/terrain/grass_path_2_nor_gl.jpg",
+        "arm": "assets/textures/terrain/grass_path_2_arm.jpg"
+      }
+    },
+    {
+      "id": "weathered_planks",
+      "name": "Weathered Planks",
+      "category": "wood",
+      "sourceUrl": "https://polyhaven.com/a/weathered_planks",
+      "authors": "Dario Barresi (Processing), Dimitrios Savva (Photography)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/wood/weathered_planks_diff.jpg",
+        "nor_gl": "assets/textures/wood/weathered_planks_nor_gl.jpg",
+        "arm": "assets/textures/wood/weathered_planks_arm.jpg"
+      }
+    },
+    {
+      "id": "wood_floor_deck",
+      "name": "Wood Floor Deck",
+      "category": "wood",
+      "sourceUrl": "https://polyhaven.com/a/wood_floor_deck",
+      "authors": "Dimitrios Savva (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/wood/wood_floor_deck_diff.jpg",
+        "nor_gl": "assets/textures/wood/wood_floor_deck_nor_gl.jpg",
+        "arm": "assets/textures/wood/wood_floor_deck_arm.jpg"
+      }
+    },
+    {
+      "id": "plank_flooring_02",
+      "name": "Plank Flooring 02",
+      "category": "wood",
+      "sourceUrl": "https://polyhaven.com/a/plank_flooring_02",
+      "authors": "Dario Barresi (Processing), Dimitrios Savva (Photography)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/wood/plank_flooring_02_diff.jpg",
+        "nor_gl": "assets/textures/wood/plank_flooring_02_nor_gl.jpg",
+        "arm": "assets/textures/wood/plank_flooring_02_arm.jpg"
+      }
+    },
+    {
+      "id": "wood_cabinet_worn_long",
+      "name": "Wood Cabinet Worn Long",
+      "category": "wood",
+      "sourceUrl": "https://polyhaven.com/a/wood_cabinet_worn_long",
+      "authors": "Dimitrios Savva (Photography), Rico Cilliers (Processing)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/wood/wood_cabinet_worn_long_diff.jpg",
+        "nor_gl": "assets/textures/wood/wood_cabinet_worn_long_nor_gl.jpg",
+        "arm": "assets/textures/wood/wood_cabinet_worn_long_arm.jpg"
+      }
+    },
+    {
+      "id": "rusty_metal_02",
+      "name": "Rusty Metal 02",
+      "category": "metal",
+      "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/metal/rusty_metal_02_diff.jpg",
+        "nor_gl": "assets/textures/metal/rusty_metal_02_nor_gl.jpg",
+        "arm": "assets/textures/metal/rusty_metal_02_arm.jpg"
+      }
+    },
+    {
+      "id": "metal_plate",
+      "name": "Metal Plate",
+      "category": "metal",
+      "sourceUrl": "https://polyhaven.com/a/metal_plate",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/metal/metal_plate_diff.jpg",
+        "nor_gl": "assets/textures/metal/metal_plate_nor_gl.jpg",
+        "arm": "assets/textures/metal/metal_plate_arm.jpg"
+      }
+    },
+    {
+      "id": "corrugated_iron",
+      "name": "Corrugated Iron",
+      "category": "metal",
+      "sourceUrl": "https://polyhaven.com/a/corrugated_iron",
+      "authors": "Jenelle van Heerden (Processing), Dimitrios Savva (Photography)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/metal/corrugated_iron_diff.jpg",
+        "nor_gl": "assets/textures/metal/corrugated_iron_nor_gl.jpg",
+        "arm": "assets/textures/metal/corrugated_iron_arm.jpg"
+      }
+    },
+    {
+      "id": "blue_metal_plate",
+      "name": "Blue Metal Plate",
+      "category": "metal",
+      "sourceUrl": "https://polyhaven.com/a/blue_metal_plate",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/metal/blue_metal_plate_diff.jpg",
+        "nor_gl": "assets/textures/metal/blue_metal_plate_nor_gl.jpg",
+        "arm": "assets/textures/metal/blue_metal_plate_arm.jpg"
+      }
+    },
+    {
+      "id": "concrete_wall_008",
+      "name": "Concrete Wall 008",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/concrete_wall_008",
+      "authors": "Dario Barresi (Processing ), Charlotte Baglioni (Photography)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/concrete_wall_008_diff.jpg",
+        "nor_gl": "assets/textures/concrete/concrete_wall_008_nor_gl.jpg",
+        "arm": "assets/textures/concrete/concrete_wall_008_arm.jpg"
+      }
+    },
+    {
+      "id": "concrete_floor_worn_001",
+      "name": "Concrete Floor Worn 001",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "authors": "Dimitrios Savva (Photography), Rico Cilliers (Processing)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/concrete_floor_worn_001_diff.jpg",
+        "nor_gl": "assets/textures/concrete/concrete_floor_worn_001_nor_gl.jpg",
+        "arm": "assets/textures/concrete/concrete_floor_worn_001_arm.jpg"
+      }
+    },
+    {
+      "id": "concrete_wall_004",
+      "name": "Concrete Wall 004",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/concrete_wall_004",
+      "authors": "Dario Barresi (Processing), Charlotte Baglioni (Photography)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/concrete_wall_004_diff.jpg",
+        "nor_gl": "assets/textures/concrete/concrete_wall_004_nor_gl.jpg",
+        "arm": "assets/textures/concrete/concrete_wall_004_arm.jpg"
+      }
+    },
+    {
+      "id": "plastered_wall_04",
+      "name": "Plastered Wall 04",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/plastered_wall_04",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/plastered_wall_04_diff.jpg",
+        "nor_gl": "assets/textures/concrete/plastered_wall_04_nor_gl.jpg",
+        "arm": "assets/textures/concrete/plastered_wall_04_arm.jpg"
+      }
+    },
+    {
+      "id": "red_brick_03",
+      "name": "Red Brick 03",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/red_brick_03",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/red_brick_03_diff.jpg",
+        "nor_gl": "assets/textures/concrete/red_brick_03_nor_gl.jpg",
+        "arm": "assets/textures/concrete/red_brick_03_arm.jpg"
+      }
+    },
+    {
+      "id": "roof_tiles_14",
+      "name": "Roof Tiles 14",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/roof_tiles_14",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/roof_tiles_14_diff.jpg",
+        "nor_gl": "assets/textures/concrete/roof_tiles_14_nor_gl.jpg",
+        "arm": "assets/textures/concrete/roof_tiles_14_arm.jpg"
+      }
+    },
+    {
+      "id": "white_rough_plaster",
+      "name": "White Rough Plaster",
+      "category": "concrete",
+      "sourceUrl": "https://polyhaven.com/a/white_rough_plaster",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/concrete/white_rough_plaster_diff.jpg",
+        "nor_gl": "assets/textures/concrete/white_rough_plaster_nor_gl.jpg",
+        "arm": "assets/textures/concrete/white_rough_plaster_arm.jpg"
+      }
+    },
+    {
+      "id": "bark_brown_02",
+      "name": "Bark Brown 02",
+      "category": "vegetation",
+      "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+      "authors": "Rob Tuytel (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false,
+      "maps": {
+        "diff": "assets/textures/vegetation/bark_brown_02_diff.jpg",
+        "nor_gl": "assets/textures/vegetation/bark_brown_02_nor_gl.jpg",
+        "arm": "assets/textures/vegetation/bark_brown_02_arm.jpg"
+      }
+    }
+  ],
+  "hdris": [
+    {
+      "id": "moonless_golf",
+      "name": "Moonless Golf",
+      "localPath": "assets/environments/moonless_golf_1k.hdr",
+      "sourceUrl": "https://polyhaven.com/a/moonless_golf",
+      "authors": "Greg Zaal (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false
+    },
+    {
+      "id": "kloppenheim_02",
+      "name": "Kloppenheim 02",
+      "localPath": "assets/environments/kloppenheim_02_1k.hdr",
+      "sourceUrl": "https://polyhaven.com/a/kloppenheim_02",
+      "authors": "Greg Zaal (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false
+    },
+    {
+      "id": "dikhololo_night",
+      "name": "Dikhololo Night",
+      "localPath": "assets/environments/dikhololo_night_1k.hdr",
+      "sourceUrl": "https://polyhaven.com/a/dikhololo_night",
+      "authors": "Greg Zaal (All)",
+      "license": "CC0 1.0",
+      "attributionRequired": false
+    }
+  ]
+}

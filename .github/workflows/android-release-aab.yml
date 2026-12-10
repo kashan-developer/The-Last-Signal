@@ -1,0 +1,81 @@
+name: android-release-aab
+
+# Builds a SIGNED release AAB for Google Play. Manual only. Requires these repository secrets:
+#   ANDROID_KEYSTORE_BASE64   base64 of the upload keystore (.jks)
+#   ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD
+#   VITE_ADMOB_APP_ID_ANDROID, VITE_ADMOB_REWARDED_ID, VITE_ADMOB_INTERSTITIAL_ID (real ids; leave unset to keep test ads)
+# The workflow never uploads to Play; upload the artifact yourself in Play Console.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'versionName (e.g. 1.0.0)'
+        required: true
+        default: '1.0.0'
+      version_code:
+        description: 'versionCode (integer, must increase every upload)'
+        required: true
+        default: '1'
+      production_ads:
+        description: 'Use real AdMob ids (requires secrets)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: release
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: android-actions/setup-android@v3
+      - run: npm ci
+      - name: Configure ads mode
+        run: |
+          if [ "${{ inputs.production_ads }}" = "true" ]; then
+            echo "VITE_ADS_TEST_MODE=false" >> "$GITHUB_ENV"
+            echo "VITE_ADMOB_REWARDED_ID=${{ secrets.VITE_ADMOB_REWARDED_ID }}" >> "$GITHUB_ENV"
+            echo "VITE_ADMOB_INTERSTITIAL_ID=${{ secrets.VITE_ADMOB_INTERSTITIAL_ID }}" >> "$GITHUB_ENV"
+            echo "VITE_ADMOB_APP_ID=${{ secrets.VITE_ADMOB_APP_ID_ANDROID }}" >> "$GITHUB_ENV"
+            echo "ADMOB_APP_ID_ANDROID=${{ secrets.VITE_ADMOB_APP_ID_ANDROID }}" >> "$GITHUB_ENV"
+          fi
+      - name: Validate release configuration
+        run: node scripts/validate-release-config.mjs --mode=${{ inputs.production_ads && 'production' || 'test' }}
+      - run: npm test
+      - run: npm run build
+      - run: npx cap sync android
+      - name: Restore keystore
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then echo "::error::ANDROID_KEYSTORE_BASE64 secret is not set"; exit 1; fi
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
+      - name: Bundle release
+        working-directory: android
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ inputs.version_code }}
+        run: ./gradlew bundleRelease --no-daemon
+      - name: Remove keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/upload.jks"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: the-last-signal-release-aab-${{ inputs.version_name }}-${{ inputs.version_code }}
+          path: android/app/build/outputs/bundle/release/*.aab
+          retention-days: 30

@@ -1,0 +1,41 @@
+{
+  "name": "the-last-signal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The Last Signal — a first-person cinematic mystery survival adventure built with Babylon.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:web": "vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "validate:release": "node scripts/validate-release-config.mjs",
+    "assets:fetch": "node scripts/fetch-assets.mjs",
+    "assets:audio": "node scripts/generate-audio.mjs",
+    "store:graphics": "node scripts/capture-store-assets.mjs",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^9.39.0",
+    "@babylonjs/loaders": "^9.39.0",
+    "@capacitor-community/admob": "^9.0.0",
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/screen-orientation": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1",
+    "@playwright/test": "^1.63.0",
+    "jsdom": "^31.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

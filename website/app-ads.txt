@@ -1,0 +1,5 @@
+# app-ads.txt for The Last Signal — TEMPLATE
+# 1. Replace pub-0000000000000000 with your AdMob publisher id (AdMob → Settings → Account information).
+# 2. Host this file at the ROOT of the developer website listed in Google Play Console (https://your-domain/app-ads.txt).
+# 3. Remove these comment lines if you prefer; comments are allowed by the IAB spec.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

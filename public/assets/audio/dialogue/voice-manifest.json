@@ -1,0 +1,4 @@
+{
+  "$comment": "List the voice line ids that have a recorded file at assets/audio/dialogue/<id>.mp3. Ids are the `voice` fields in src/story/dialogue.ts. Lines without a file show subtitles only (radio lines also play the synthesized radio-voice bed).",
+  "available": []
+}
