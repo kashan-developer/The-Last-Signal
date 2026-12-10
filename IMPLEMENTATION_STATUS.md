@@ -14,7 +14,7 @@ verified. Nothing here should be read as a claim beyond what is written.
 | E2E (Playwright, Chromium + SwiftShader) | `npm run test:e2e` | __E2E_RESULT__ |
 | Every chapter loads | scripted headless loads of chapters 1–5 | all reach `playing` with no page errors |
 | Visual review | headless screenshots (software GL, low preset) of every chapter | terrain, roads, buildings, interiors, screens and lighting render; issues found were fixed (terrain winding, light falloff, emissive screens, a mis-scaled shelf model) |
-| Store screenshots | `node scripts/capture-store-assets.mjs` | __CAPTURE_RESULT__ |
+| Store screenshots | `node scripts/capture-store-assets.mjs` | 7 real captures + 512 icon + 1024×500 feature graphic produced (software renderer: dark, the tower in 06 barely visible — re-capture on a GPU) |
 | Android launcher icons / splash | `node scripts/android-icons.mjs` | generated from the original branding SVGs |
 | Capacitor Android project | `cap add android` / `cap sync android` (via Node 24) | project generated and synced; 6 plugins detected |
 
