@@ -25,6 +25,8 @@ Touch: left-side floating joystick, right-side look, on-screen buttons. Gamepads
 | `npm run assets:fetch` | re-download CC0 assets from Poly Haven + regenerate the asset manifest |
 | `npm run assets:audio` | regenerate the original synthesized audio |
 | `node scripts/validate-release-config.mjs --mode=production` | release guard |
+| `npm run store:graphics` | Play screenshots, 512 icon and feature graphic captured from the running game (needs `npx vite --mode e2e --port 5173`) |
+| `npm run android:icons` | Android launcher icons + splash from the branding SVGs |
 | `npx cap sync android` | copy the web build into the Android project (Node 24+) |
 
 Dev-only Asset Manager (preview/replace models, textures and sounds): `npm run dev`, then open

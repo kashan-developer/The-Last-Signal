@@ -16,6 +16,7 @@
     "assets:fetch": "node scripts/fetch-assets.mjs",
     "assets:audio": "node scripts/generate-audio.mjs",
     "store:graphics": "node scripts/capture-store-assets.mjs",
+    "android:icons": "node scripts/android-icons.mjs",
     "cap:sync": "npx cap sync android"
   },
   "dependencies": {

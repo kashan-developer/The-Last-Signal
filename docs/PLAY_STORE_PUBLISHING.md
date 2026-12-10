@@ -47,3 +47,12 @@ Data is encrypted in transit (HTTPS). Users can delete local data in-app (Settin
 | App icon | 512×512 PNG | publishing-assets/icon-512.png |
 | Feature graphic | 1024×500 | publishing-assets/feature-graphic-1024x500.png |
 | Phone screenshots | 16:9 landscape, min 320 px side | publishing-assets/screenshots/ (captured from the real game) |
+
+Regenerate them from the running game (no mock-ups):
+```
+npx vite --mode e2e --port 5173        # terminal 1
+npm run store:graphics                 # terminal 2 (add --graphics-only to remake only icon + feature graphic)
+npm run android:icons                  # launcher icons + splash from the same branding SVGs
+```
+The checked-in captures come from a software renderer; re-capture on a machine with a GPU (`--preset=high`)
+for the final listing. Check the current size and count rules in Play Console before uploading.

@@ -5,11 +5,12 @@
  *   publishing-assets/icon-512.png       — from public/assets/images/branding/icon.svg
  *   publishing-assets/feature-graphic-1024x500.png — a real screenshot + the logo
  * Requires a running dev server in e2e mode:  npx vite --mode e2e --port 5173
- * Usage: node scripts/capture-store-assets.mjs [--preset=medium] [--url=http://localhost:5173/]
+ * Usage: node scripts/capture-store-assets.mjs [--preset=medium] [--url=http://localhost:5173/] [--graphics-only]
  * Uses Playwright's Chromium; ImageMagick (`convert`) for the icon/feature graphic.
  */
 import { chromium } from 'playwright';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { svgToPngs } from './lib/svg-png.mjs';
 import { execFileSync } from 'node:child_process';
 
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) ?? `=${d}`).split('=').slice(1).join('=');
@@ -26,6 +27,8 @@ const SHOTS = [
   [5, {}, [2, 0.3, 104, 0, 0.3], '06-the-tower', true],
 ];
 
+const graphicsOnly = process.argv.includes('--graphics-only'); // re-make icon + feature graphic from existing shots
+if (!graphicsOnly) {
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
 await page.goto(URL_);
@@ -40,9 +43,15 @@ for (const [n, flags, [x, dy, z, yaw, pitch], name, light] of SHOTS) {
   console.log('captured', name);
 }
 await browser.close();
+}
 
-execFileSync('convert', ['-background', 'none', '-density', '384', 'public/assets/images/branding/icon.svg', '-resize', '512x512', `${OUT}/icon-512.png`]);
+// Play requires a 512x512 32-bit PNG icon; the logo is rasterized for the feature graphic.
+await svgToPngs([
+  { svg: 'public/assets/images/branding/icon.svg', out: `${OUT}/icon-512.png`, width: 512 },
+  { svg: 'public/assets/images/branding/logo.svg', out: `${OUT}/.logo-tmp.png`, width: 620, height: 213 },
+]);
 execFileSync('convert', [`${OUT}/screenshots/01-storm-road.png`, '-resize', '1024x576^', '-gravity', 'center', '-extent', '1024x500',
-  '(', '-background', 'none', '-density', '200', 'public/assets/images/branding/logo.svg', '-resize', '620x', ')', '-gravity', 'center', '-geometry', '+0-10', '-composite', `${OUT}/feature-graphic-1024x500.png`]);
+  `${OUT}/.logo-tmp.png`, '-gravity', 'center', '-geometry', '+0-10', '-composite', `${OUT}/feature-graphic-1024x500.png`]);
+rmSync(`${OUT}/.logo-tmp.png`, { force: true });
 writeFileSync(`${OUT}/screenshots/README.md`, `Captured ${new Date().toISOString()} from the running game (preset: ${preset}, software renderer) by scripts/capture-store-assets.mjs. Re-capture on a real GPU for final store art.\n`);
 console.log('done');
