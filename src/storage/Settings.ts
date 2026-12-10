@@ -9,7 +9,7 @@ export interface PrivacySettings { adConsent: 'unknown' | 'personalized' | 'non-
 
 export interface Settings { graphics: GraphicsSettings; audio: AudioSettings; controls: ControlSettings; accessibility: AccessibilitySettings; privacy: PrivacySettings; language: string; }
 
-export function presetGraphics(p: QualityPreset): GraphicsSettings { return { preset: p, renderer: 'webgl2', ...GRAPHICS_PRESETS[p] }; }
+export function presetGraphics(p: QualityPreset): GraphicsSettings { return { preset: p, renderer: 'webgl2', showFps: false, ...GRAPHICS_PRESETS[p] }; }
 
 export function defaultSettings(): Settings {
   return {
@@ -52,6 +52,6 @@ export class SettingsStore extends Emitter<SettingsEvents> {
     this.store.set(KEY, JSON.stringify(this.value));
     this.emit('changed', this.value);
   }
-  applyPreset(p: QualityPreset): void { this.update((s) => { s.graphics = { ...presetGraphics(p), renderer: s.graphics.renderer }; }); }
+  applyPreset(p: QualityPreset): void { this.update((s) => { s.graphics = { ...presetGraphics(p), renderer: s.graphics.renderer, showFps: s.graphics.showFps }; }); }
   reset(): void { this.value = defaultSettings(); this.store.set(KEY, JSON.stringify(this.value)); this.emit('changed', this.value); }
 }

@@ -99,7 +99,7 @@ export class Vegetation {
     m.transparencyMode = PBRMaterial.PBRMATERIAL_ALPHATEST; m.alphaCutOff = 0.45;
     m.backFaceCulling = false; m.twoSidedLighting = true;
     m.metallic = 0; m.roughness = 0.95; m.albedoColor = new Color3(0.42, 0.55, 0.42); m.environmentIntensity = 0.35; m.specularIntensity = 0.2;
-    m.subSurface.isTranslucencyEnabled = true; m.subSurface.translucencyIntensity = 0.4;
+    // (subsurface translucency made needles glow white under the flashlight; left off)
     m.maxSimultaneousLights = 6;
     this.foliageMat = m;
     return m;

@@ -98,7 +98,9 @@ export const chapter1: ChapterModule = {
     scatter('grass', Math.round(900 * q), 0.8, 1.6, nearWalk);
     scatter('branches', Math.round(160 * q), 0.6, 1.1, nearWalk);
     scatter('shrub', Math.round(220 * q), 0.7, 1.4, nearWalk);
-    scatter('mossRocks', Math.round(90 * q), 0.8, 2.2, nearWalk);
+    // mossRocks is a whole ~8 x 7 m rock set: keep it small and well away from paths and buildings
+    scatter('mossRocks', Math.round(70 * q), 0.35, 0.8, (x, z) => nearWalk(x, z) && distToPolyline(x, z, ROAD).d > 12 && distToPolyline(x, z, TRAIL).d > 8
+      && Math.hypot(x - CABIN.x, z - CABIN.z) > 18 && Math.hypot(x - HUT.x, z - HUT.z) > 15);
     for (let i = 0; i < 14; i++) { const x = -100 + r() * 180, z = -50 + r() * 250; if (clear(x, z)) w.place('boulder', G(x, z, -0.3), { rotY: r() * 6, scale: 1 + r() * 1.6 }); }
     for (let i = 0; i < 18; i++) { const x = -100 + r() * 180, z = -50 + r() * 250; if (clear(x, z)) w.place(r() < 0.5 ? 'deadTree' : 'stump', G(x, z), { rotY: r() * 6, scale: 0.9 + r() * 0.6 }); }
 
@@ -111,7 +113,7 @@ export const chapter1: ChapterModule = {
     if (exited()) car.doorHinge.rotation.y = -1.1;
     // driver door interaction (exit), then fuse panel under dash
     w.interactions.register({
-      id: 'door_close', meshes: [car.door, car.doorGlass],
+      id: 'car_door', meshes: [car.door, car.doorGlass],
       prompt: () => (!exited() ? 'Open the driver\'s door' : !st.has('fuse') && !st.is('radio_repaired') && st.is('radio_taken') ? 'Take fuse from the fuse panel' : 'Car door'),
       enabled: () => !exited() || (st.is('radio_taken') && !st.has('fuse') && !st.is('radio_repaired')),
       onInteract: async () => {

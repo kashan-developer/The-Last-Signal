@@ -20,7 +20,13 @@ type Panel = { el: HTMLElement; body: HTMLElement; foot: HTMLElement };
 export class Screens {
   fps: ((v: number) => void) | null = null;
   constructor(private g: Game) {
-    if (isDev) { const f = h('div', { class: 'fps' }); g.ui.root.append(f); let acc = 0; this.fps = (v) => { if (++acc % 20 === 0) f.textContent = `${v.toFixed(0)} fps · scale ${g.gfx.currentDynamicScale.toFixed(2)}`; }; }
+    // Frame-rate counter: Settings → Graphics → "Show FPS counter" (works in release builds, for device testing).
+    const f = h('div', { class: 'fps' }); g.ui.root.append(f); let acc = 0;
+    this.fps = (v) => {
+      if (++acc % 20 !== 0) return;
+      const on = g.settings.value.graphics.showFps; f.style.display = on ? '' : 'none';
+      if (on) f.textContent = `${v.toFixed(0)} fps · scale ${g.gfx.currentDynamicScale.toFixed(2)}`;
+    };
   }
 
   private panel(id: string, title: string, kicker = '', opts: { wide?: boolean; onClose?: () => void; closable?: boolean; transparent?: boolean } = {}): Panel {
@@ -62,7 +68,7 @@ export class Screens {
         h('a', { onclick: () => this.privacy() }, 'Privacy'), h('a', { onclick: () => this.controls() }, 'Controls'),
         h('a', { href: BRANDING.links.support, target: '_blank', rel: 'noopener' }, 'Support'), h('span', {}, `v${BRANDING.version}`))));
     g.ui.push('main', menu);
-    if (g.settings.value.privacy.consentAskedAt === 0) setTimeout(() => { if (g.mode === 'menu' && !g.ui.isOpen('consent')) this.firstRunConsent(); }, 600);
+    if (g.settings.value.privacy.consentAskedAt === 0) setTimeout(() => { if (g.settings.value.privacy.consentAskedAt === 0 && g.mode === 'menu' && !g.ui.isOpen('consent')) this.firstRunConsent(); }, 600); // re-check: answered meanwhile → don't show
   }
 
   /** First-run privacy notice: explains ads/analytics; native builds then show Google's UMP form. */
@@ -155,6 +161,7 @@ export class Screens {
           row('Ambient occlusion', toggle(() => v.graphics.ambientOcclusion, (b) => { v.graphics.ambientOcclusion = b; custom(); })),
           row('Anti-aliasing', seg(['off', 'fxaa', 'msaa'], () => v.graphics.antiAliasing, (x) => { v.graphics.antiAliasing = x as 'off'; custom(); }, ['Off', 'FXAA', 'MSAA 4×'])),
           row('Frame rate limit', seg([30, 60, 0], () => v.graphics.fpsLimit, (x) => { v.graphics.fpsLimit = x as 30; custom(); }, ['30', '60', 'Unlimited']), '30 FPS saves battery on phones.'),
+          row('Show FPS counter', toggle(() => v.graphics.showFps, (b) => { v.graphics.showFps = b; }), 'For checking performance on your device.'),
           row('Post-processing', toggle(() => v.graphics.postProcessing, (b) => { v.graphics.postProcessing = b; custom(); })),
           row('Bloom', toggle(() => v.graphics.bloom, (b) => { v.graphics.bloom = b; custom(); })),
           row('Light rays', toggle(() => v.graphics.lightRays, (b) => { v.graphics.lightRays = b; custom(); })),

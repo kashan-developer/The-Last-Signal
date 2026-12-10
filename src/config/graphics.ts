@@ -19,9 +19,10 @@ export interface GraphicsSettings {
   motionBlur: boolean;
   filmGrain: boolean;
   renderer: 'webgl2' | 'webgpu';
+  showFps: boolean; // on-screen frame-rate counter (not part of presets)
 }
 
-export const GRAPHICS_PRESETS: Record<QualityPreset, Omit<GraphicsSettings, 'preset' | 'renderer'>> = {
+export const GRAPHICS_PRESETS: Record<QualityPreset, Omit<GraphicsSettings, 'preset' | 'renderer' | 'showFps'>> = {
   low: { renderScale: 0.6, adaptiveResolution: true, textureQuality: 'low', shadowQuality: 0, vegetationDensity: 0.35, viewDistance: 70, particleQuality: 0.35, reflections: false, ambientOcclusion: false, antiAliasing: 'off', fpsLimit: 30, postProcessing: true, bloom: false, lightRays: false, motionBlur: false, filmGrain: false },
   medium: { renderScale: 0.8, adaptiveResolution: true, textureQuality: 'high', shadowQuality: 1, vegetationDensity: 0.6, viewDistance: 110, particleQuality: 0.6, reflections: false, ambientOcclusion: false, antiAliasing: 'fxaa', fpsLimit: 30, postProcessing: true, bloom: true, lightRays: false, motionBlur: false, filmGrain: true },
   high: { renderScale: 1, adaptiveResolution: true, textureQuality: 'high', shadowQuality: 2, vegetationDensity: 0.85, viewDistance: 160, particleQuality: 0.85, reflections: true, ambientOcclusion: true, antiAliasing: 'fxaa', fpsLimit: 60, postProcessing: true, bloom: true, lightRays: false, motionBlur: false, filmGrain: true },

@@ -100,8 +100,10 @@ export const chapter5: ChapterModule = {
     const r = rng(9);
     const pl = (n: number) => { const out = []; for (let i = 0, t = 0; i < n && t < n * 10; t++) { const x = -40 + r() * 80, z = -10 + r() * 150; if (!clear(x, z)) continue; out.push({ x, y: H(x, z), z, rotY: r() * 6.28, scale: 0.7 + r() * 0.9 }); i++; } return out; };
     w.assets.scatter('grass', pl(Math.round(600 * w.gfxSettings.vegetationDensity)));
-    w.assets.scatter('mossRocks', pl(90)); w.assets.scatter('branches', pl(80)); w.assets.scatter('shrub', pl(60));
-    for (let i = 0; i < 16; i++) { const x = -40 + r() * 80, z = 0 + r() * 120; if (clear(x, z)) w.place('boulder', G(x, z, -0.4), { rotY: r() * 6, scale: 1.2 + r() * 2 }); }
+    // mossRocks is a whole ~8 x 7 m rock set: smaller, and kept clear of the path
+    w.assets.scatter('mossRocks', pl(160).filter((p) => distToPolyline(p.x, p.z, PATH).d > 9).slice(0, 60).map((p) => ({ ...p, scale: 0.35 + (p.scale - 0.7) * 0.45 })));
+    w.assets.scatter('branches', pl(80)); w.assets.scatter('shrub', pl(60));
+    for (let i = 0; i < 16; i++) { const x = -40 + r() * 80, z = 0 + r() * 120; if (clear(x, z) && distToPolyline(x, z, PATH).d > 6) w.place('boulder', G(x, z, -0.4), { rotY: r() * 6, scale: 1.2 + r() * 2 }); }
 
     // lift exit
     w.buildings.block('liftHouse', [3, 3, 3], G(0, -10, 1.5), 'concreteWall', {});

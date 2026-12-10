@@ -35,9 +35,11 @@ test('movement input moves the player', async ({ page }) => {
   await bootToMenu(page);
   await startChapter(page, 1, { car_exited: true });
   const before = await page.evaluate(() => (window as any).__TLS__.world.player.position.z);
-  await page.keyboard.down('KeyW'); await page.waitForTimeout(6000); await page.keyboard.up('KeyW');
-  const after = await page.evaluate(() => (window as any).__TLS__.world.player.position.z);
-  expect(Math.abs(after - before)).toBeGreaterThan(0.3);
+  expect(await page.evaluate(() => (window as any).__TLS__.ui.isOpen('consent'))).toBe(false);
+  await page.keyboard.down('KeyW');
+  // software GL can run below 1 fps in CI: wait for movement instead of a fixed time
+  await page.waitForFunction((z0) => Math.abs((window as any).__TLS__.world.player.position.z - z0) > 0.3, before, { timeout: 90_000, polling: 500 });
+  await page.keyboard.up('KeyW');
 });
 
 test('pause menu opens and save survives a reload', async ({ page }) => {
