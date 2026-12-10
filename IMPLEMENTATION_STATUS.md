@@ -11,7 +11,8 @@ verified. Nothing here should be read as a claim beyond what is written.
 | Unit tests (Vitest) | `npm test` | **39 / 39 passed** (save/migrations/corruption, puzzles + layout solutions, story wiring audit, missions, ads caps/consent with a mock provider, settings) |
 | Production web build | `npm run build` | succeeds; Babylon chunk 7.58 MB (1.67 MB gzip) — size warning only |
 | Release-config guard | `node scripts/validate-release-config.mjs` | test mode passes; production mode **fails as intended** without real AdMob ids |
-| E2E (Playwright, Chromium + SwiftShader) | `npm run test:e2e` | __E2E_RESULT__ |
+| E2E (Playwright, Chromium + SwiftShader) | `npm run test:e2e` in GitHub Actions (`test.yml`) | **6 / 6 passed** (run 48616884505). The first CI run failed 3/6 and exposed two real bugs (consent popup race, wrong car-door id), both fixed |
+| Debug APK | GitHub Actions `android-apk.yml` | **builds** (run 48616884732); artifact `the-last-signal-debug-apk` (~70 MB). Not yet installed on a phone |
 | Every chapter loads | scripted headless loads of chapters 1–5 | all reach `playing` with no page errors |
 | Visual review | headless screenshots (software GL, low preset) of every chapter | terrain, roads, buildings, interiors, screens and lighting render; issues found were fixed (terrain winding, light falloff, emissive screens, a mis-scaled shelf model) |
 | Store screenshots | `node scripts/capture-store-assets.mjs` | 7 real captures + 512 icon + 1024×500 feature graphic produced (software renderer: dark, the tower in 06 barely visible — re-capture on a GPU) |
@@ -20,11 +21,8 @@ verified. Nothing here should be read as a claim beyond what is written.
 
 ## Not verified / not done
 
-- **No APK or AAB has been built.** The container has no Android SDK/JDK toolchain. The Gradle project and the
-  GitHub Actions workflows (`android-apk.yml`, `android-release-aab.yml`) are written but **have never run**.
-- **GitHub Actions have not run**, and the work is **not pushed**: the push to `claude/quirky-babbage-ena3hm`
-  was refused (403, no GitHub access for this session). Connect GitHub to Claude, install the Claude GitHub App
-  on the repository, then push.
+- **The debug APK has not been installed on a real device** yet. The signed release **AAB has never been built**
+  (`android-release-aab.yml` needs the keystore secrets first).
 - **Native AdMob / UMP / Play Billing never executed on a device.** Only the simulated provider (E2E) and
   a mock (unit tests) ran. Ads stay on Google test ids; billing is disabled until real products exist.
 - **Performance on real phones is unmeasured.** All rendering checks used a software renderer (~1–15 fps),
@@ -51,9 +49,8 @@ verified. Nothing here should be read as a claim beyond what is written.
 
 ## Exact continuation steps
 
-1. Connect GitHub for Claude (claude.ai → connect GitHub) and install the Claude GitHub App on
-   `kashan-developer/The-Last-Signal`, then: `git push -u origin claude/quirky-babbage-ena3hm`.
-2. Let `test.yml` run; then run `android-apk.yml` to get a debug APK and install it on a phone (`adb install`).
+1. Download the `the-last-signal-debug-apk` artifact from the latest `android-apk` run and install it on a phone.
+2. (Optional) Merge the branch into `main` if you want a conventional default branch.
 3. Play through all chapters on the device; note FPS (Settings → show FPS) and adjust presets in
    `src/config/graphics.ts` / `src/rendering/GraphicsManager.ts`.
 4. Create the upload keystore locally (see `docs/ANDROID_BUILD.md`), add the four `ANDROID_*` GitHub Secrets,
